@@ -1,0 +1,20 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs" xmlns:bal="http://wixtoolset.org/schemas/v4/wxs/bal">
+  <Bundle Name="LanBridge" Manufacturer="LanBridge" Version="0.2.6.0" UpgradeCode="71EED6A7-24A6-457B-9626-4F50909DF7AC"
+          IconSourceFile="..\src\Desktop\Assets\LanBridge.ico">
+    <BootstrapperApplication>
+      <bal:WixStandardBootstrapperApplication Theme="hyperlinkLicense" LicenseUrl=""
+        LaunchTarget="[ProgramFiles64Folder]\LanBridge\desktop\LanBridge.Desktop.exe"/>
+      <Payload Name="1033\thm.wxl" SourceFile="Setup.en-us.wxl"/>
+      <Payload Name="2052\thm.wxl" SourceFile="Setup.zh-cn.wxl"/>
+    </BootstrapperApplication>
+    <Chain>
+      <MsiPackage Id="WireGuard" SourceFile="$(WireGuardMsi)" Permanent="yes" Compressed="yes" Visible="no">
+        <MsiProperty Name="DO_NOT_LAUNCH" Value="1"/>
+      </MsiPackage>
+      <MsiPackage SourceFile="..\out\installer\LanBridge.msi" Compressed="yes" Visible="no"/>
+    </Chain>
+  </Bundle>
+</Wix>
+
+
+

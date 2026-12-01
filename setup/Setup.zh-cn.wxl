@@ -1,0 +1,66 @@
+<WixLocalization Culture="zh-cn" Language="2052" xmlns="http://wixtoolset.org/schemas/v4/wxl">
+  <String Id="Caption" Value="安装现场互联"/>
+  <String Id="Title" Value="现场互联"/>
+  <String Id="CheckingForUpdatesLabel" Value="正在检查更新"/>
+  <String Id="UpdateButton" Value="更新到 [WixStdBAUpdateAvailable]"/>
+  <String Id="InstallHeader" Value="安装现场互联"/>
+  <String Id="InstallMessage" Value="将安装桌面程序、连接服务和二层虚拟网卡。选择「安装」继续。"/>
+  <String Id="InstallMessageOptions" Value="选择「安装」将桌面程序、连接服务和虚拟网卡装到本机。"/>
+  <String Id="InstallVersion" Value="版本 [WixBundleVersion]"/>
+  <String Id="ConfirmCancelMessage" Value="要取消安装吗？"/>
+  <String Id="ExecuteUpgradeRelatedBundleMessage" Value="正在更新现有版本"/>
+  <String Id="HelpHeader" Value="安装选项"/>
+  <String Id="HelpText" Value="/install 安装&#xA;/repair 修复&#xA;/uninstall 卸载&#xA;/quiet 静默运行&#xA;/norestart 禁止自动重启&#xA;/log 路径 保存安装日志"/>
+  <String Id="HelpCloseButton" Value="关闭"/>
+  <String Id="InstallLicenseLinkText" Value="[WixBundleName] 许可协议"/>
+  <String Id="InstallAcceptCheckbox" Value="同意许可协议"/>
+  <String Id="InstallOptionsButton" Value="选项"/>
+  <String Id="InstallInstallButton" Value="安装"/>
+  <String Id="InstallCancelButton" Value="取消"/>
+  <String Id="OptionsHeader" Value="安装选项"/>
+  <String Id="OptionsLocationLabel" Value="安装位置"/>
+  <String Id="OptionsBrowseButton" Value="浏览"/>
+  <String Id="OptionsOkButton" Value="确定"/>
+  <String Id="OptionsCancelButton" Value="取消"/>
+  <String Id="ProgressHeader" Value="正在安装"/>
+  <String Id="ProgressLabel" Value="正在处理"/>
+  <String Id="OverallProgressPackageText" Value="正在准备安装…"/>
+  <String Id="ProgressCancelButton" Value="取消"/>
+  <String Id="ModifyHeader" Value="维护现场互联"/>
+  <String Id="ModifyRepairButton" Value="修复"/>
+  <String Id="ModifyUninstallButton" Value="卸载"/>
+  <String Id="ModifyCancelButton" Value="关闭"/>
+  <String Id="SuccessHeader" Value="安装完成"/>
+  <String Id="SuccessCacheHeader" Value="已缓存安装文件"/>
+  <String Id="SuccessInstallHeader" Value="安装完成"/>
+  <String Id="SuccessLayoutHeader" Value="安装文件已准备好"/>
+  <String Id="SuccessModifyHeader" Value="修改完成"/>
+  <String Id="SuccessRepairHeader" Value="修复完成"/>
+  <String Id="SuccessUninstallHeader" Value="卸载完成"/>
+  <String Id="SuccessUnsafeUninstallHeader" Value="卸载完成"/>
+  <String Id="SuccessLaunchButton" Value="打开现场互联"/>
+  <String Id="SuccessRestartText" Value="请重新启动电脑以完成安装。"/>
+  <String Id="SuccessUninstallRestartText" Value="请重新启动电脑以完成卸载。"/>
+  <String Id="SuccessRestartButton" Value="重新启动"/>
+  <String Id="SuccessCloseButton" Value="关闭"/>
+  <String Id="FailureHeader" Value="安装失败"/>
+  <String Id="FailureCacheHeader" Value="无法缓存安装文件"/>
+  <String Id="FailureInstallHeader" Value="安装失败"/>
+  <String Id="FailureLayoutHeader" Value="无法准备安装文件"/>
+  <String Id="FailureModifyHeader" Value="修改失败"/>
+  <String Id="FailureRepairHeader" Value="修复失败"/>
+  <String Id="FailureUninstallHeader" Value="卸载失败"/>
+  <String Id="FailureUnsafeUninstallHeader" Value="卸载失败"/>
+  <String Id="FailureHyperlinkLogText" Value="请打开 &lt;a href=&quot;#&quot;&gt;安装日志&lt;/a&gt; 查看详情。"/>
+  <String Id="FailureRestartText" Value="请重新启动电脑以恢复安装前的状态。"/>
+  <String Id="FailureRestartButton" Value="重新启动"/>
+  <String Id="FailureCloseButton" Value="关闭"/>
+  <String Id="FilesInUseTitle" Value="有文件正在使用"/>
+  <String Id="FilesInUseLabel" Value="请关闭正在使用安装文件的程序。"/>
+  <String Id="FilesInUseNetfxCloseRadioButton" Value="关闭这些程序"/>
+  <String Id="FilesInUseCloseRadioButton" Value="关闭这些程序，安装后重新打开"/>
+  <String Id="FilesInUseDontCloseRadioButton" Value="保留这些程序，稍后重新启动"/>
+  <String Id="FilesInUseRetryButton" Value="重试"/>
+  <String Id="FilesInUseIgnoreButton" Value="继续"/>
+  <String Id="FilesInUseExitButton" Value="退出"/>
+</WixLocalization>

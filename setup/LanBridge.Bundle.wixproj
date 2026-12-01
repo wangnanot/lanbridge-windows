@@ -1,0 +1,17 @@
+<Project Sdk="WixToolset.Sdk/6.0.2">
+  <PropertyGroup>
+    <OutputType>Bundle</OutputType>
+    <OutputName>LanBridge-Setup-x64</OutputName>
+    <InstallerPlatform>x64</InstallerPlatform>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <EnableDefaultEmbeddedResourceItems>false</EnableDefaultEmbeddedResourceItems>
+    <WireGuardMsi Condition="'$(WireGuardMsi)'==''">$(LOCALAPPDATA)\LanBridgeBuild\wireguard-amd64-1.1.1.msi</WireGuardMsi>
+    <DefineConstants>WireGuardMsi=$(WireGuardMsi)</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Bundle.wxs"/>
+    <PackageReference Include="WixToolset.Bal.wixext" Version="6.0.2"/>
+  </ItemGroup>
+</Project>
+
+

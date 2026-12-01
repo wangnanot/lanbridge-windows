@@ -1,0 +1,66 @@
+<WixLocalization Culture="en-us" Language="1033" xmlns="http://wixtoolset.org/schemas/v4/wxl">
+  <String Id="Caption" Value="LanBridge Setup"/>
+  <String Id="Title" Value="LanBridge"/>
+  <String Id="CheckingForUpdatesLabel" Value="Checking for updates"/>
+  <String Id="UpdateButton" Value="Update to [WixStdBAUpdateAvailable]"/>
+  <String Id="InstallHeader" Value="Install LanBridge"/>
+  <String Id="InstallMessage" Value="Setup installs LanBridge, its connection service, and the virtual adapter. Select Install to continue."/>
+  <String Id="InstallMessageOptions" Value="Select Install to set up LanBridge on this computer."/>
+  <String Id="InstallVersion" Value="Version [WixBundleVersion]"/>
+  <String Id="ConfirmCancelMessage" Value="Cancel setup?"/>
+  <String Id="ExecuteUpgradeRelatedBundleMessage" Value="Removing the earlier version"/>
+  <String Id="HelpHeader" Value="Setup options"/>
+  <String Id="HelpText" Value="/install Install&#xA;/repair Repair&#xA;/uninstall Uninstall&#xA;/quiet Run without a window&#xA;/norestart Suppress automatic restart&#xA;/log Path Write the setup log"/>
+  <String Id="HelpCloseButton" Value="Close"/>
+  <String Id="InstallLicenseLinkText" Value="LanBridge license terms"/>
+  <String Id="InstallAcceptCheckbox" Value="Accept the license terms"/>
+  <String Id="InstallOptionsButton" Value="Options"/>
+  <String Id="InstallInstallButton" Value="Install"/>
+  <String Id="InstallCancelButton" Value="Cancel"/>
+  <String Id="OptionsHeader" Value="Setup options"/>
+  <String Id="OptionsLocationLabel" Value="Installation location"/>
+  <String Id="OptionsBrowseButton" Value="Browse"/>
+  <String Id="OptionsOkButton" Value="OK"/>
+  <String Id="OptionsCancelButton" Value="Cancel"/>
+  <String Id="ProgressHeader" Value="Installing"/>
+  <String Id="ProgressLabel" Value="Working on"/>
+  <String Id="OverallProgressPackageText" Value="Getting ready…"/>
+  <String Id="ProgressCancelButton" Value="Cancel"/>
+  <String Id="ModifyHeader" Value="Maintain LanBridge"/>
+  <String Id="ModifyRepairButton" Value="Repair"/>
+  <String Id="ModifyUninstallButton" Value="Uninstall"/>
+  <String Id="ModifyCancelButton" Value="Close"/>
+  <String Id="SuccessHeader" Value="Done"/>
+  <String Id="SuccessCacheHeader" Value="Installation files saved"/>
+  <String Id="SuccessInstallHeader" Value="LanBridge is ready"/>
+  <String Id="SuccessLayoutHeader" Value="Installation files are ready"/>
+  <String Id="SuccessModifyHeader" Value="Changes applied"/>
+  <String Id="SuccessRepairHeader" Value="Repair complete"/>
+  <String Id="SuccessUninstallHeader" Value="LanBridge removed"/>
+  <String Id="SuccessUnsafeUninstallHeader" Value="LanBridge removed"/>
+  <String Id="SuccessLaunchButton" Value="Open LanBridge"/>
+  <String Id="SuccessRestartText" Value="Restart Windows to finish setup."/>
+  <String Id="SuccessUninstallRestartText" Value="Restart Windows to finish uninstalling."/>
+  <String Id="SuccessRestartButton" Value="Restart"/>
+  <String Id="SuccessCloseButton" Value="Close"/>
+  <String Id="FailureHeader" Value="Setup couldn’t finish"/>
+  <String Id="FailureCacheHeader" Value="Couldn’t save the installation files"/>
+  <String Id="FailureInstallHeader" Value="Couldn’t install LanBridge"/>
+  <String Id="FailureLayoutHeader" Value="Couldn’t prepare the installation files"/>
+  <String Id="FailureModifyHeader" Value="Couldn’t apply changes"/>
+  <String Id="FailureRepairHeader" Value="Couldn’t repair LanBridge"/>
+  <String Id="FailureUninstallHeader" Value="Couldn’t remove LanBridge"/>
+  <String Id="FailureUnsafeUninstallHeader" Value="Couldn’t remove LanBridge"/>
+  <String Id="FailureHyperlinkLogText" Value="Open the &lt;a href=&quot;#&quot;&gt;setup log&lt;/a&gt; for details."/>
+  <String Id="FailureRestartText" Value="Restart Windows to restore the previous state."/>
+  <String Id="FailureRestartButton" Value="Restart"/>
+  <String Id="FailureCloseButton" Value="Close"/>
+  <String Id="FilesInUseTitle" Value="Files are in use"/>
+  <String Id="FilesInUseLabel" Value="Close the apps using these installation files to continue."/>
+  <String Id="FilesInUseNetfxCloseRadioButton" Value="Close these apps"/>
+  <String Id="FilesInUseCloseRadioButton" Value="Close these apps and reopen them after setup"/>
+  <String Id="FilesInUseDontCloseRadioButton" Value="Keep these apps open and restart later"/>
+  <String Id="FilesInUseRetryButton" Value="Retry"/>
+  <String Id="FilesInUseIgnoreButton" Value="Continue"/>
+  <String Id="FilesInUseExitButton" Value="Exit"/>
+</WixLocalization>

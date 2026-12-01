@@ -1,0 +1,61 @@
+<Application
+    x:Class="LanBridge.Desktop.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <XamlControlsResources xmlns="using:Microsoft.UI.Xaml.Controls" />
+            </ResourceDictionary.MergedDictionaries>
+            <ResourceDictionary.ThemeDictionaries>
+                <ResourceDictionary x:Key="Light">
+                    <SolidColorBrush x:Key="Canvas" Color="#C4F0F4FD"/>
+                    <SolidColorBrush x:Key="Sidebar" Color="#DDF9FBFF"/>
+                    <SolidColorBrush x:Key="Surface" Color="#EEFDFEFF"/>
+                    <SolidColorBrush x:Key="Stroke" Color="#97BECBE0"/>
+                    <SolidColorBrush x:Key="Ink" Color="#151C2B"/>
+                    <SolidColorBrush x:Key="Muted" Color="#4C5A70"/>
+                    <SolidColorBrush x:Key="Accent" Color="#145CCE"/>
+                    <SolidColorBrush x:Key="OnAccent" Color="#FFFFFF"/>
+                    <SolidColorBrush x:Key="AccentDim" Color="#DCE9FC"/>
+                    <SolidColorBrush x:Key="Success" Color="#207144"/>
+                    <SolidColorBrush x:Key="Warning" Color="#82500E"/>
+                    <SolidColorBrush x:Key="Neutral" Color="#E9EEF6"/>
+                    <LinearGradientBrush x:Key="HeroBrush" StartPoint="0,0" EndPoint="1,1"><GradientStop Color="#FAFFFFFF" Offset="0"/><GradientStop Color="#F1DDE9FD" Offset="1"/></LinearGradientBrush>
+                </ResourceDictionary>
+                <ResourceDictionary x:Key="Dark">
+                    <SolidColorBrush x:Key="Canvas" Color="#E6181C28"/>
+                    <SolidColorBrush x:Key="Sidebar" Color="#DE262D3D"/>
+                    <SolidColorBrush x:Key="Surface" Color="#EE2A3142"/>
+                    <SolidColorBrush x:Key="Stroke" Color="#BA54607A"/>
+                    <SolidColorBrush x:Key="Ink" Color="#F0F3FB"/>
+                    <SolidColorBrush x:Key="Muted" Color="#B5C1D7"/>
+                    <SolidColorBrush x:Key="Accent" Color="#8FB8FF"/>
+                    <SolidColorBrush x:Key="OnAccent" Color="#102340"/>
+                    <SolidColorBrush x:Key="AccentDim" Color="#30466C"/>
+                    <SolidColorBrush x:Key="Success" Color="#85D7A6"/>
+                    <SolidColorBrush x:Key="Warning" Color="#FFD18C"/>
+                    <SolidColorBrush x:Key="Neutral" Color="#3B4760"/>
+                    <LinearGradientBrush x:Key="HeroBrush" StartPoint="0,0" EndPoint="1,1"><GradientStop Color="#F7354058" Offset="0"/><GradientStop Color="#F025324E" Offset="1"/></LinearGradientBrush>
+                </ResourceDictionary>
+                <ResourceDictionary x:Key="HighContrast">
+                    <SolidColorBrush x:Key="Canvas" Color="{ThemeResource SystemColorWindowColor}"/>
+                    <SolidColorBrush x:Key="Sidebar" Color="{ThemeResource SystemColorWindowColor}"/>
+                    <SolidColorBrush x:Key="Surface" Color="{ThemeResource SystemColorWindowColor}"/>
+                    <SolidColorBrush x:Key="Stroke" Color="{ThemeResource SystemColorWindowTextColor}"/>
+                    <SolidColorBrush x:Key="Ink" Color="{ThemeResource SystemColorWindowTextColor}"/>
+                    <SolidColorBrush x:Key="Muted" Color="{ThemeResource SystemColorWindowTextColor}"/>
+                    <SolidColorBrush x:Key="Accent" Color="{ThemeResource SystemColorHighlightColor}"/>
+                    <SolidColorBrush x:Key="OnAccent" Color="{ThemeResource SystemColorHighlightTextColor}"/>
+                    <SolidColorBrush x:Key="AccentDim" Color="{ThemeResource SystemColorWindowColor}"/>
+                    <SolidColorBrush x:Key="Success" Color="{ThemeResource SystemColorWindowTextColor}"/>
+                    <SolidColorBrush x:Key="Warning" Color="{ThemeResource SystemColorWindowTextColor}"/>
+                    <SolidColorBrush x:Key="Neutral" Color="{ThemeResource SystemColorWindowColor}"/>
+                    <SolidColorBrush x:Key="HeroBrush" Color="{ThemeResource SystemColorWindowColor}"/>
+                </ResourceDictionary>
+            </ResourceDictionary.ThemeDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
+
+

@@ -1,0 +1,55 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="现场互联" Manufacturer="现场互联" Version="0.2.6" Language="2052" Codepage="936"
+           UpgradeCode="16968A5C-5D7A-4F3F-9FF8-A677A3FF1BAD" Scope="perMachine">
+    <MajorUpgrade DowngradeErrorMessage="已安装更新版本的现场互联。"/>
+    <MediaTemplate EmbedCab="yes"/>
+    <Launch Condition="Installed OR (VersionNT64)" Message="现场互联需要 Windows 10 版本 2004 或更高的 64 位系统。"/>
+    <StandardDirectory Id="ProgramFiles64Folder">
+      <Directory Id="INSTALLDIR" Name="LanBridge">
+        <Directory Id="APPDIR" Name="desktop"/>
+        <Directory Id="SERVICEDIR" Name="service">
+          <Directory Id="TAPDIR" Name="tap"/>
+        </Directory>
+      </Directory>
+    </StandardDirectory>
+    <StandardDirectory Id="ProgramMenuFolder"/>
+    <Component Directory="APPDIR" Id="DesktopLauncher" Guid="61E394D0-A08B-4D26-BC5C-63192C35B892">
+      <File Id="DesktopExecutable" Source="..\out\desktop\LanBridge.Desktop.exe" KeyPath="yes">
+        <Shortcut Id="Shortcut" Directory="ProgramMenuFolder" Name="LanBridge 现场互联" Advertise="yes" WorkingDirectory="APPDIR" Description="连接到已授权的现场网段"/>
+      </File>
+    </Component>
+    <ComponentGroup Id="Desktop" Directory="APPDIR">
+      <Files Include="..\out\desktop\**\*">
+        <Exclude Files="..\out\desktop\**\*.pdb;..\out\desktop\LanBridge.Desktop.exe"/>
+      </Files>
+    </ComponentGroup>
+    <Component Directory="SERVICEDIR" Id="BridgeService" Guid="F1FD8282-1900-4141-9A8D-D768388135C0">
+      <File Id="BridgeServiceFile" Source="..\out\service\LanBridge.Service.exe" KeyPath="yes"/>
+      <ServiceInstall Id="InstallBridge" Name="LanBridgeFieldAccess" DisplayName="现场互联"
+        Description="管理已授权站点的二层远程连接。" Type="ownProcess" Start="auto" ErrorControl="normal"/>
+      <ServiceControl Id="ManageBridge" Name="LanBridgeFieldAccess" Start="install" Stop="both" Remove="uninstall" Wait="yes"/>
+    </Component>
+    <Component Directory="SERVICEDIR" Id="VxlanBridge">
+      <File Source="..\out\service\lanbridge-vxlan.exe" KeyPath="yes"/>
+    </Component>
+    <ComponentGroup Id="TapDriver" Directory="TAPDIR">
+      <Files Include="..\out\tap\OemVista.inf"/>
+      <Files Include="..\out\tap\tap0901.cat"/>
+      <Files Include="..\out\tap\tap0901.sys"/>
+      <Files Include="..\out\tap\tapctl.exe"/>
+      <Files Include="..\out\tap\vcruntime140.dll"/>
+      <Files Include="..\out\tap\license.txt"/>
+    </ComponentGroup>
+    <Feature Id="Product" Title="现场互联" Level="1">
+      <ComponentRef Id="DesktopLauncher"/>
+      <ComponentRef Id="BridgeService"/>
+      <ComponentRef Id="VxlanBridge"/>
+      <ComponentGroupRef Id="TapDriver"/>
+      <ComponentGroupRef Id="Desktop"/>
+    </Feature>
+  </Package>
+</Wix>
+
+
+
+
