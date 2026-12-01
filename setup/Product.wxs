@@ -32,6 +32,9 @@
     <Component Directory="SERVICEDIR" Id="VxlanBridge">
       <File Source="..\out\service\lanbridge-vxlan.exe" KeyPath="yes"/>
     </Component>
+    <Component Directory="SERVICEDIR" Id="VxlanDependencyLicenses">
+      <File Source="..\out\service\VXLAN-DEPENDENCY-LICENSES.txt" KeyPath="yes"/>
+    </Component>
     <ComponentGroup Id="TapDriver" Directory="TAPDIR">
       <Files Include="..\out\tap\OemVista.inf"/>
       <Files Include="..\out\tap\tap0901.cat"/>
@@ -44,6 +47,7 @@
       <ComponentRef Id="DesktopLauncher"/>
       <ComponentRef Id="BridgeService"/>
       <ComponentRef Id="VxlanBridge"/>
+      <ComponentRef Id="VxlanDependencyLicenses"/>
       <ComponentGroupRef Id="TapDriver"/>
       <ComponentGroupRef Id="Desktop"/>
     </Feature>

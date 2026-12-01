@@ -111,6 +111,14 @@ try {
     try {
         & $Go build -trimpath -o (Join-Path $root 'out/service/lanbridge-vxlan.exe') .
         if ($LASTEXITCODE -ne 0) { throw "VXLAN 构建失败，退出代码 $LASTEXITCODE" }
+
+        $notices = foreach ($module in 'github.com/songgao/water','golang.org/x/sys') {
+            $moduleDir = & $Go list -m -f '{{.Dir}}' $module
+            if ($LASTEXITCODE -ne 0 -or !$moduleDir) { throw "无法定位依赖的许可证 $module" }
+            $module
+            Get-Content -LiteralPath (Join-Path $moduleDir 'LICENSE') -Raw
+        }
+        $notices | Set-Content -LiteralPath (Join-Path $root 'out/service/VXLAN-DEPENDENCY-LICENSES.txt') -Encoding utf8
     } finally { Pop-Location }
 
     Invoke-Build @('build','setup/LanBridge.Setup.wixproj','-c','Release',"-p:OutputPath=$staging","-p:BaseIntermediateOutputPath=obj/Product/")

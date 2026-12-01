@@ -2,6 +2,8 @@
 
 面向现场工程师的 Windows x64 二层接入客户端，使用 C#、.NET 10 和 WinUI 3。Continm 站点通过 WireGuard + VXLAN 接入现场二层网络。
 
+[下载 Windows 测试安装包](https://github.com/wangnanot/lanbridge-windows/releases) · [Code signing policy 与隐私说明](CODE_SIGNING.md)
+
 ## 登录和连接
 
 1. 运行 out/installer/LanBridge-Setup-x64.exe，然后从开始菜单打开「LanBridge 现场互联」。
@@ -15,7 +17,7 @@
 
 ## 构建
 
-使用 .NET 10 SDK 和 Go 工具链。在项目根目录运行下面的命令。
+使用 global.json 指定的 .NET 10 SDK 和 src/Vxlan/go.mod 指定的 Go 工具链。在项目根目录运行下面的命令。
 
     pwsh -File .\setup\Build.ps1
 
