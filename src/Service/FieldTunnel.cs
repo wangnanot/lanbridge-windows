@@ -78,12 +78,14 @@ internal static class FieldTunnel
                 await OpenVpn.EnsureTapAsync(token);
             await RecoverAsync();
             var tapComment = site is null ? "" : TapAddressComment + site.Address;
+            // Some cellular paths drop larger WireGuard packets. Keep gateway-only TCP segments smaller.
+            var tunnelMtu = site is null ? 1280 : 1420;
             var config = $"""
                 {tapComment}
                 [Interface]
                 PrivateKey = {privateKey}
                 Address = {address}/32
-                MTU = 1420
+                MTU = {tunnelMtu}
                 [Peer]
                 PublicKey = {profile.HubPublicKey}
                 Endpoint = {profile.HubEndpoint}
