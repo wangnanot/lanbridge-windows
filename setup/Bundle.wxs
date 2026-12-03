@@ -1,5 +1,5 @@
 <Wix xmlns="http://wixtoolset.org/schemas/v4/wxs" xmlns:bal="http://wixtoolset.org/schemas/v4/wxs/bal">
-  <Bundle Name="LanBridge" Manufacturer="LanBridge" Version="0.2.6.0" UpgradeCode="71EED6A7-24A6-457B-9626-4F50909DF7AC"
+  <Bundle Name="LanBridge" Manufacturer="LanBridge" Version="0.2.7.0" UpgradeCode="71EED6A7-24A6-457B-9626-4F50909DF7AC"
           IconSourceFile="..\src\Desktop\Assets\LanBridge.ico">
     <BootstrapperApplication>
       <bal:WixStandardBootstrapperApplication Theme="hyperlinkLicense" LicenseUrl=""

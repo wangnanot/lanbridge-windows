@@ -12,6 +12,8 @@ Maintainers use multi-factor authentication for GitHub and will use it for SignP
 
 ## Privacy policy
 
+When a user checks for updates, the desktop client sends its version in an unauthenticated request to GitHub and downloads the selected installer from this repository's public releases.
+
 When a user signs in, the desktop client sends the submitted email address and password to [Continm](https://continm.com/) over HTTPS. The client stores the returned session token in Windows Credential Locker. It uses that token to retrieve authorized sites and to request, renew or release a connection, including the selected site identifier and the generated WireGuard public key where needed. The private tunnel key is used by the local service and WireGuard to establish the connection. Signing out removes the saved token from Windows Credential Locker.
 
 While connected, the client routes the site's network traffic through the configured WireGuard endpoint. A configured Layer 2 connection also transports Ethernet frames through VXLAN. Connection diagnostics can be saved to a file at the user's request. The client does not automatically upload those exports. The bundled WireGuard and TAP components provide local networking and do not require users to sign in to a vendor service. See the [WireGuard protocol](https://www.wireguard.com/protocol/) and the [OpenVPN organization privacy policy](https://openvpn.net/privacy-policy/).

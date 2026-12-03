@@ -158,10 +158,16 @@
                                 </MenuFlyout>
                             </Button.Flyout>
                         </Button>
-                        <Button Grid.Column="2" x:Name="HelpButton" Click="ShowConfiguration" CornerRadius="14"
+                        <Button Grid.Column="2" x:Name="HelpButton" CornerRadius="14"
                                 Background="Transparent" BorderThickness="0" Padding="7,5"
-                                AutomationProperties.Name="站点配置说明" ToolTipService.ToolTip="站点配置说明">
+                                AutomationProperties.Name="帮助" ToolTipService.ToolTip="帮助">
                             <FontIcon Glyph="&#xE897;" FontFamily="Segoe Fluent Icons" FontSize="14" Foreground="{ThemeResource Muted}"/>
+                            <Button.Flyout>
+                                <MenuFlyout>
+                                    <MenuFlyoutItem x:Name="OpenContinmItem" Text="打开 Continm" Click="ShowConfiguration"/>
+                                    <MenuFlyoutItem x:Name="CheckForUpdatesItem" Text="检查更新" Click="CheckForUpdatesClicked"/>
+                                </MenuFlyout>
+                            </Button.Flyout>
                         </Button>
                     </Grid>
                 </Grid>

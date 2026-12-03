@@ -47,8 +47,10 @@ public sealed partial class MainWindow
         AutomationProperties.SetName(RouteMap, L("连接路径", "Connection path"));
         AutomationProperties.SetName(LanguageButton, L("语言", "Language"));
         ToolTipService.SetToolTip(LanguageButton, L("语言", "Language"));
-        AutomationProperties.SetName(HelpButton, L("打开 Continm", "Open Continm"));
-        ToolTipService.SetToolTip(HelpButton, L("打开 Continm", "Open Continm"));
+        AutomationProperties.SetName(HelpButton, L("帮助", "Help"));
+        ToolTipService.SetToolTip(HelpButton, L("帮助", "Help"));
+        OpenContinmItem.Text = L("打开 Continm", "Open Continm");
+        CheckForUpdatesItem.Text = L("检查更新", "Check for updates");
         SystemLanguageItem.Text = L("跟随系统", "Use system language");
         SystemLanguageItem.IsChecked = languageChoice == "system";
         ChineseLanguageItem.IsChecked = languageChoice == "zh";

@@ -1,5 +1,5 @@
 <Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
-  <Package Name="现场互联" Manufacturer="现场互联" Version="0.2.6" Language="2052" Codepage="936"
+  <Package Name="现场互联" Manufacturer="现场互联" Version="0.2.7" Language="2052" Codepage="936"
            UpgradeCode="16968A5C-5D7A-4F3F-9FF8-A677A3FF1BAD" Scope="perMachine">
     <MajorUpgrade DowngradeErrorMessage="已安装更新版本的现场互联。"/>
     <MediaTemplate EmbedCab="yes"/>

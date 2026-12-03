@@ -326,9 +326,8 @@ public sealed partial class MainWindow : Window
         await Call(site.Online is null ? "connect" : "field-connect", site.Id);
     }
 
-    // gw-agent is the site with a verified gateway management endpoint.
-    private Uri? GatewayWebUri => Selected?.Id == "gw-agent" &&
-        snapshot is { SiteId: "gw-agent", Phase: "connected", GatewayAddress: { } gateway } &&
+    private Uri? GatewayWebUri => Selected is { } site && site.Id == snapshot.SiteId &&
+        snapshot is { Phase: "connected", GatewayAddress: { } gateway } &&
         System.Net.IPAddress.TryParse(gateway, out var address) &&
         address.AddressFamily == System.Net.Sockets.AddressFamily.InterNetwork
             ? new UriBuilder(Uri.UriSchemeHttp, address.ToString(), 8080).Uri : null;
@@ -453,6 +452,8 @@ public sealed partial class MainWindow : Window
     private async void Quit()
     {
         ShowWindow();
+        if (!HelpButton.IsEnabled)
+            return;
         if (Running && await Dialog(L("退出现场互联", "Quit LanBridge"), L("退出前会断开当前连接。", "Your current site will disconnect when you quit."), L("断开并退出", "Disconnect and quit")) != ContentDialogResult.Primary)
             return;
         if (Running)
