@@ -1,5 +1,5 @@
 <Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
-  <Package Name="现场互联" Manufacturer="现场互联" Version="0.2.8" Language="2052" Codepage="936"
+  <Package Name="现场互联" Manufacturer="现场互联" Version="0.2.9" Language="2052" Codepage="936"
            UpgradeCode="16968A5C-5D7A-4F3F-9FF8-A677A3FF1BAD" Scope="perMachine">
     <MajorUpgrade DowngradeErrorMessage="已安装更新版本的现场互联。"/>
     <MediaTemplate EmbedCab="yes"/>
@@ -13,9 +13,11 @@
       </Directory>
     </StandardDirectory>
     <StandardDirectory Id="ProgramMenuFolder"/>
+    <Icon Id="LanBridge.Desktop.exe" SourceFile="..\out\desktop\LanBridge.Desktop.exe"/>
     <Component Directory="APPDIR" Id="DesktopLauncher" Guid="61E394D0-A08B-4D26-BC5C-63192C35B892">
       <File Id="DesktopExecutable" Source="..\out\desktop\LanBridge.Desktop.exe" KeyPath="yes">
-        <Shortcut Id="Shortcut" Directory="ProgramMenuFolder" Name="LanBridge 现场互联" Advertise="yes" WorkingDirectory="APPDIR" Description="连接到已授权的现场网段"/>
+        <Shortcut Id="Shortcut" Directory="ProgramMenuFolder" Name="LanBridge 现场互联" Advertise="yes"
+                  Icon="LanBridge.Desktop.exe" IconIndex="0" WorkingDirectory="APPDIR" Description="连接到已授权的现场网段"/>
       </File>
     </Component>
     <ComponentGroup Id="Desktop" Directory="APPDIR">
